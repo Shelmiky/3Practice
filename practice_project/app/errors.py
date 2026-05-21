@@ -1,0 +1,2 @@
+class PermanentJobError(Exception):
+    pass
